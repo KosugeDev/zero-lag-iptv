@@ -27,7 +27,7 @@
 
 | Modern Player & Channel List | Themes & Customization |
 | :---: | :---: |
-| ![Main Interface](https://via.placeholder.com/600x340/0f172a/38bdf8?text=Main+Player+Screenshot) | ![Theme Menu](https://via.placeholder.com/600x340/0f172a/38bdf8?text=Themes+%26+Settings+Screenshot) |
+| ![Main Interface](https://github.com/user-attachments/assets/d0aa6768-aa6f-42c2-be4d-9ebf8a75fe0a) | ![Theme Menu](https://github.com/user-attachments/assets/f655144c-49d6-40fe-a3ee-f9868b786ba2) |
 
 ---
 
