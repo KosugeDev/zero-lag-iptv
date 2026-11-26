@@ -52,7 +52,7 @@ This repository serves as the official documentation and binary distribution hub
 * **UI Virtualization at Scale:** Utilizes virtualized list containers (`VirtualizingStackPanel`) to render playlists exceeding **10,000+ channels** with constant memory overhead and zero scroll lag.
 * **Hybrid Media Engine Orchestration:** Combines hardware-accelerated **WebView2** rendering for low-latency HLS/web streams with **LibVLCSharp** native decoding fallback, balancing zapping speed with universal codec compatibility.
 * **Memory-Efficient M3U Parser:** Custom asynchronous stream parser that extracts metadata tags (`tvg-logo`, `group-title`, `tvg-id`) using low-allocation string processing rather than heavy DOM/object trees.
-* **Persistent Local Caching:** Caches runtime assemblies and parsed workspace state in `%LocalAppData%\ZeroLag IPTV\v2.0`, cutting subsequent initialization times from ~8 seconds down to under 1 second.
+* **Persistent Local Caching:** Caches runtime assemblies and parsed workspace state in `%LocalAppData%\ZeroLag IPTV\v2.1`, cutting subsequent initialization times from ~8 seconds down to under 1 second.
 
 ---
 
